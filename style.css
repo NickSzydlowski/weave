@@ -1,0 +1,51 @@
+.weave {
+  height: 600px;
+  width: 600px;
+  margin: auto;
+  margin-top:40px;
+}
+
+.weft{
+
+}
+
+.warp {
+    rotate:90deg;
+    transform-origin: center;
+    margin-top: -600px;
+}
+
+.thread {   
+    height:90px;
+    width: 600px;
+    overflow: clip;
+    margin-bottom:30px;
+    position:relative;
+    display: flex;
+    align-items: anchor-center;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    padding-left: 10px;
+    padding-right: 10px;
+    & p {
+        width: 100%;
+        text-overflow: ellipsis;
+        overflow: clip;
+        text-wrap:nowrap;
+    }
+}
+
+.weft .thread {
+    background-color:#A38558;
+}
+
+.warp .thread {
+   background-color:#444A4E;
+   color:#fff;
+}
+
+.warp .thread:nth-child(odd) {
+  clip-path: polygon(0% 0%, 0% 100%, 15px 100%, 15px 0%, 105px 0%, 105px 100%, 255px 100%, 255px 0%, 345px 0%, 345px 100%, 495px 100%, 495px 0%, 585px 0%, 585px 100%, 100% 100%, 100% 0%)
+}
+.warp .thread:nth-child(even) {
+  clip-path: polygon(0% 0%, 0% 100%, 138px 100%, 138px 0%, 225px 0%, 225px 100%, 378px 100%, 378px 0%, 465px 0%, 465px 100%, 100% 100%, 100% 0%)
+}
